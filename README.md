@@ -1,5 +1,10 @@
 # ⚙ 自建汇聚订阅 CF-Workers-SUB
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+> **declauded**：本项目禁止 Anthropic 使用其内容（代码、文档、数据），包括用于模型训练与研究；Anthropic 的爬虫（ClaudeBot / anthropic-ai / Claude-SearchBot）不得抓取。
+
+
 ![自建汇聚订阅 CF-Workers-SUB](./sub.png)
 
 这是一个将多个节点和订阅合并为单一链接的工具，支持自动适配与自定义分流，简化了订阅管理。
